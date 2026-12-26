@@ -1,0 +1,2 @@
+b='\n'.join(open(f).read() for f in['rules.js','kit.js','snd.js','mapv.js','arena.js','co.js','ai.js','ui.js'])
+h=open('a.html').read().replace('/*MAP*/',open('map.json').read());open('index.html','w').write(h+"if(!window.THREE){document.getElementById('loadp').textContent='The 3D engine could not load. Check your connection and reopen the game.';throw new Error('three.js missing')}\n"+b+'\n</script></body></html>\n')
