@@ -109,6 +109,10 @@ button.go,button.go::before,.lb b,.lb b::before,#who,#who::before,.sw{clip-path:
 .tip{display:flex;gap:10px;align-items:center;background:var(--card);border:1.5px solid var(--br);border-radius:10px;padding:10px 8px 10px 13px;margin-bottom:14px}.tip p{flex:1;margin:0;font-size:15px;line-height:1.25;color:var(--soft)}.tip b{display:block;color:var(--ink);font-size:16.5px}.tip .x{flex:none;width:44px;padding:0;min-height:44px;display:grid;place-items:center;border:0;background:none}
 #title .card{padding-bottom:0}#title .st{position:sticky;bottom:0;padding:9px 0 calc(14px + env(safe-area-inset-bottom,0px));background:#ece3cd}
 @media (max-height:760px) and (min-height:481px){#title .card{max-height:74%}#title h1{font-size:clamp(38px,12vw,60px)}#title .sub{margin-top:6px;font-size:16px}}
+input.pl{border-left-width:1.5px;padding-left:14px}.nh{margin:0 0 12px;color:var(--soft);font-size:15px;line-height:1.3}
+.word{font:400 clamp(25px,7.6vw,40px)/1.15 "Alfa Slab One",Impact,sans-serif;background:#fffaf0;color:#1c1812;border-radius:10px;padding:15px 18px;margin:18px 0 2px;box-shadow:0 0 0 2.5px var(--br);user-select:text;-webkit-user-select:text;max-width:100%;text-wrap:balance}
+.lk{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;justify-content:center}#pass .lk button{min-width:0;min-height:48px;font-size:16.5px;color:#1c1812}
+#sheet .ns{font-size:15.5px;margin:0;padding-top:10px;border-top:1.5px solid var(--line)}.nd{display:inline-block;width:12px;height:14px;clip-path:var(--hex);background:#3f7440;margin-right:7px;vertical-align:-1px}.nd.idle{background:#a0865a}.nd.off{background:#b3261e}
 /* keep clear of the notch and rounded corners when held sideways */
 @media (max-height:480px){#top{padding-left:calc(12px + env(safe-area-inset-left,0px));padding-right:calc(12px + env(safe-area-inset-right,0px))}#side,#toast,#slip{left:calc(12px + env(safe-area-inset-left,0px))}#sheet{width:calc(360px + env(safe-area-inset-right,0px));padding-right:calc(14px + env(safe-area-inset-right,0px));padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}#title .card,.over .card{padding-right:calc(18px + env(safe-area-inset-right,0px))}#title .card{max-width:calc(420px + env(safe-area-inset-right,0px))}#vs{left:calc(10px + env(safe-area-inset-left,0px));right:calc(10px + env(safe-area-inset-right,0px))}#skipco,#pick{right:calc(12px + env(safe-area-inset-right,0px))}}
 </style></head><body>
@@ -120,7 +124,7 @@ button.go,button.go::before,.lb b,.lb b::before,#who,#who::before,.sw{clip-path:
 <div id="toast" role="status"></div>
 <div id="fight"><div id="vs"></div><div id="cry" class="big"></div><div id="fp"><div id="dice"></div><div id="fm" role="status"></div><div class="row" id="fb"></div></div></div>
 <div id="council"><button id="skipco">Skip</button><div id="slip" role="status"></div><div id="pick"></div></div>
-<div id="title" class="over"><h1>Tabletop<br>Thunder</h1><p class="sub">Take on the computer, or pass the phone.</p><div class="card" id="setup"></div></div>
+<div id="title" class="over"><h1>Tabletop<br>Thunder</h1><p class="sub">Take on the computer, or a friend.</p><div class="card" id="setup"></div></div>
 <div id="pass" class="over"></div>
 <div id="modal" class="over"><div class="card"></div></div>
 <div id="flash"></div><div id="load"><div><div class="big" style="font-size:34px">Tabletop Thunder</div><p id="loadp">Mustering the armies</p><div style="width:240px;height:8px;border-radius:4px;background:#ffffff26;overflow:hidden;margin:auto"><div id="loadb" style="height:100%;width:0;background:#d9b46a"></div></div></div></div>

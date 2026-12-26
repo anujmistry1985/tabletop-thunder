@@ -1,7 +1,7 @@
 /* ---------- Shared 3D kit ---------- */
 const T3=THREE,$=i=>document.getElementById(i),V=(x,y,z)=>new T3.Vector3(x,y,z),lerp=(a,b,t)=>a+(b-a)*t,R=(a=1,b)=>b===undefined?Math.random()*a:a+Math.random()*(b-a);
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const gl=new T3.WebGLRenderer({canvas:$('c'),antialias:false,powerPreference:'high-performance'});
+const gl=(()=>{try{return new T3.WebGLRenderer({canvas:$('c'),antialias:false,powerPreference:'high-performance'})}catch(e){$('loadp').textContent='This browser has 3D graphics turned off, so the game cannot start here. Try Safari or Chrome on your phone.';throw e}})();
 gl.setPixelRatio(Math.min(devicePixelRatio||1,1.75));gl.shadowMap.enabled=true;gl.shadowMap.type=T3.PCFSoftShadowMap;gl.toneMapping=T3.NoToneMapping;gl.outputColorSpace=T3.LinearSRGBColorSpace;gl.info.autoReset=true;
 const box=(x,y,z)=>new T3.BoxGeometry(x,y,z),cyl=(a,b,h,n=10)=>new T3.CylinderGeometry(a,b,h,n);
 /* one bad pixel would bloom into a halo, so every surface guards its normal and its final value */
